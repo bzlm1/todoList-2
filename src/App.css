@@ -1,0 +1,100 @@
+:root {
+  --bg-dark: #121212;
+  --bg-card: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --accent: #bb86fc;
+  --danger: #cf6679;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Cascadia Code', Consolas, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: var(--bg-card);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #333;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: var(--bg-dark);
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #333;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+li span {
+  cursor: pointer;
+  flex: 1;
+  word-break: break-all;
+}
+
+.delete-btn {
+  background-color: var(--danger);
+  color: white;
+  padding: 5px 10px;
+  margin-left: 10px;
+}
